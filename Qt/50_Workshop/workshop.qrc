@@ -1,0 +1,36 @@
+<RCC>
+  <qresource prefix="/">
+      <file>res/crystal.ico</file>
+      <file>res/new16x16.png</file>
+      <file>res/new32x32.png</file>
+      <file>res/open16x16.png</file>
+      <file>res/open32x32.png</file>
+      <file>res/save16x16.png</file>
+      <file>res/save32x32.png</file>
+      <file>res/saveasfile16x16.png</file>
+      <file>res/saveasfile32x32.png</file>
+      <file>res/clipboard16x16.png</file>
+      <file>res/clipboard32x32.png</file>
+      <file>res/close16x16.png</file>
+      <file>res/close32x32.png</file>
+      <file>res/cut16x16.png</file>
+      <file>res/undo16x16.png</file>
+      <file>res/redo16x16.png</file>
+      <file>res/print16x16.png</file>
+      <file>res/print32x32.png</file>
+      <file>res/view_isometry_x_32x32.png</file>
+      <file>res/view_back_32x32.png</file>
+      <file>res/view_bottom_32x32.png</file>
+      <file>res/view_front_32x32.png</file>
+      <file>res/view_left_32x32.png</file>
+      <file>res/view_right_32x32.png</file>
+      <file>res/view_top_32x32.png</file>
+      <file>res/view_shadedwireframe32x32.png</file>
+      <file>res/view_shaded32x32.png</file>
+      <file>res/view_wireframe32x32.png</file>
+      <file>res/view_wirefrmquad32x32.png</file>
+      <file>res/view_hiddenremoved32x32.png</file>
+      <file>res/body24x24.png</file>
+      <file>res/root24x24.png</file>
+  </qresource>
+</RCC>

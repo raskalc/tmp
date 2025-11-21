@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/model.c3d</file>
+        <file>res/Path.png</file>
+        <file>res/Rect.png</file>
+        <file>res/Line.png</file>
+        <file>res/Text.png</file>
+        <file>res/save_file32.png</file>
+        <file>res/open_fromfile_32.png</file>
+        <file>res/proc_cancel_32.png</file>
+        <file>res/proc_ok_32.png</file>
+        <file>res/Circle.png</file>
+        <file>res/Ellips.png</file>
+        <file>res/saveasfile32x32.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/edge.cur</file>
+        <file>res/face.cur</file>
+        <file>res/point_cur.cur</file>
+        <file>res/vertex.cur</file>
+        <file>res/titleIcon.ico</file>
+        <file>res/save.svg</file>
+        <file>res/open.svg</file>
+        <file>res/delete.svg</file>
+        <file>res/direct.svg</file>
+        <file>res/recognize.svg</file>
+    </qresource>
+</RCC>

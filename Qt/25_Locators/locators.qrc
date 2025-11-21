@@ -1,0 +1,8 @@
+<!DOCTYPE RCC><RCC version="1.0">
+  <qresource>
+    <file>res/edge.cur</file>
+    <file>res/face.cur</file>
+    <file>res/vertex.cur</file>
+	<file>res/point_cur.cur</file>
+  </qresource>
+</RCC>

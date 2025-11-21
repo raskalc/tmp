@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/model.c3d</file>
+    </qresource>
+</RCC>

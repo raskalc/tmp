@@ -1,0 +1,26 @@
+﻿<RCC>
+    <qresource prefix="/">
+        <file>../res/crystal.ico</file>
+        <file>../res/view_all_32.png</file>
+        <file>../res/isometry_x.png</file>
+        <file>../res/view_back_32.png</file>
+        <file>../res/view_bottom_32.png</file>
+        <file>../res/view_front_32.png</file>
+        <file>../res/view_left_32.png</file>
+        <file>../res/view_right_32.png</file>
+        <file>../res/view_top_32.png</file>
+        <file>../res/perspctv_32.png</file>
+
+        <file>../res/dimmedWireframe.png</file>
+        <file>../res/wirefrmquad.png</file>
+        <file>../res/hiddenremoved.png</file>
+        <file>../res/shaded.png</file>
+        <file>../res/wirefrm.png</file>
+        <file>../res/desktop.png</file>
+        <file>../res/close.png</file>
+
+        <file>../res/default.c3dtheme</file>
+        <file>../res/dark.c3dtheme</file>
+        <file>../res/flat-dark.c3dtheme</file>
+    </qresource>
+</RCC>

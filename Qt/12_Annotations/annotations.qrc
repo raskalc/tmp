@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/select_32.png</file>
+        <file>res/lineardim.png</file>
+        <file>res/angledim.png</file>
+        <file>res/diameter.png</file>
+        <file>res/radius.png</file>
+        <file>res/model.c3d</file>
+        <file>res/filterbody24x24.png</file>
+        <file>res/filteredge24x24.png</file>
+        <file>res/filterface24x24.png</file>
+        <file>res/filtervertex24x24.png</file>
+        <file>res/comment3D_32.png</file>
+    </qresource>
+</RCC>

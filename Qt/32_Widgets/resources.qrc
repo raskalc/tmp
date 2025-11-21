@@ -1,0 +1,18 @@
+<!DOCTYPE RCC><RCC version="1.0">
+  <qresource>
+    <file>res/logo.png</file>
+    <file>res/sketch.png</file>
+    <file>res/move.png</file>
+    <file>res/rotate.png</file>
+    <file>res/cube.png</file>
+    <file>res/cylinder.png</file>
+    <file>res/b.png</file>
+    <file>res/bo.png</file>
+    <file>res/c.png</file>
+    <file>res/l.png</file>
+    <file>res/f.png</file>
+    <file>res/r.png</file>
+    <file>res/t.png</file>
+    <file>res/layerImage.png</file>	
+  </qresource>
+</RCC>

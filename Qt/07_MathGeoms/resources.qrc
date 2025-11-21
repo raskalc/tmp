@@ -1,0 +1,9 @@
+﻿<RCC>
+    <qresource>
+        <file>icons/line.png</file>
+        <file>icons/circle.png</file>
+        <file>icons/dot.png</file>
+        <file>icons/curve.png</file>
+        <file>icons/none.png</file>
+    </qresource>
+</RCC>

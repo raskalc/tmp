@@ -1,0 +1,15 @@
+﻿<!DOCTYPE RCC><RCC version="1.0">
+  <qresource>
+    <file>res/selection.c3d</file>
+    <file>res/filter24x24.png</file>
+    <file>res/filterseg24x24.png</file>
+    <file>res/filterbody24x24.png</file>
+    <file>res/filterface24x24.png</file>
+    <file>res/filteredge24x24.png</file>
+    <file>res/filtervertex24x24.png</file>
+    <file>res/edge.cur</file>
+    <file>res/face.cur</file>
+    <file>res/vertex.cur</file>
+    <file>res/point_cur.cur</file>
+  </qresource>
+</RCC>

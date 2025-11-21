@@ -1,0 +1,13 @@
+<!DOCTYPE RCC><RCC version="1.0">
+  <qresource>
+    <file>res/shaded.png</file>
+    <file>res/wirefrm.png</file>
+    <file>res/view_front.png</file>
+    <file>res/logo.png</file>
+    <file>res/nasa_invercargill_600.png</file>
+    <file>res/nasa_plymouth_600.png</file>
+    <file>res/nasa_ruapehu_256.png</file>
+    <file>res/nasa_wellington_256.png</file>
+    <file>res/nasa_heightmap.png</file>
+  </qresource>
+</RCC>

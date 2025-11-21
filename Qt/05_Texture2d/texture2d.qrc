@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/cube.png</file>
+        <file>res/scuare.png</file>
+    </qresource>
+</RCC>

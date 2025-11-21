@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/open_fromfile_32.png</file>
+        <file>res/save_file32.png</file>
+        <file>res/select_32.png</file>
+        <file>res/proc_measure_64.png</file>
+        <file>res/proc_collision_64.png</file>
+        <file>res/proc_reposition_32.png</file>
+        <file>res/proc_cancel_32.png</file>
+        <file>res/proc_insert_32.png</file>
+        <file>res/proc_select_32.png</file>
+        <file>res/proc_ok_32.png</file>
+    </qresource>
+</RCC>

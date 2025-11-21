@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/fv_model.c3d</file>
+        <file>res/fv_texture3d.dat</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/model.c3d</file>
+        <file>res/backgroundcolor.png</file>
+        <file>res/imagebackground.png</file>
+        <file>res/save_file32.png</file>
+    </qresource>
+</RCC>

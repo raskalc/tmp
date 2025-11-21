@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/dummy.png</file>
+        <file>res/dimmedWireframe.png</file>
+        <file>res/hiddenremoved.png</file>
+        <file>res/shaded.png</file>
+        <file>res/view_front_32.png</file>
+        <file>res/view_left_32.png</file>
+        <file>res/view_top_32.png</file>
+    </qresource>
+</RCC>
